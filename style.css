@@ -1,0 +1,74 @@
+* {
+    font-family: "Boldonse", "Climate Crisis", sans-serif;
+    font-weight: light;
+    margin: 0px;
+}
+
+.header,
+.animation,
+.vfx,
+.meshes,
+.animation,
+.vfx,
+.meshes,
+.ptext,
+.search { 
+    padding:  12px 24px;
+}
+
+
+.header,
+.animation,
+.vfx,
+.meshes,
+.navlinks {
+    font-weight: bold;
+    color: #311c05;
+}
+
+.header {
+    background-color: #EFD9C7;
+    margin: 0px;
+    padding: 12px 16px;
+}
+
+.navlinks {
+    background-color:#EFD9C7;
+    padding: 12px;
+}
+
+.logo {
+    width: auto;
+    height: 35px;
+}
+
+.ptext {
+    font-family: 'Questrial', sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: #311c05;
+    padding: 24px;
+}
+
+.animation,
+.vfx,
+.meshes {
+    background-color:#EFD9C7;
+    color: #311c05;
+}
+
+.portfooter {
+    background-color: #EFD9C7;
+    padding: 36px 24px;
+}
+
+.anim-container,
+.vfx-container,
+.mesh-container {
+    display: flex;
+    justify-content:space-evenly;
+    padding: 16px;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+}

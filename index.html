@@ -4,45 +4,65 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Homepage</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Climate+Crisis:YEAR@1979&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Afacad:ital,wght@0,400..700;1,400..700&family=Boldonse&family=Climate+Crisis:YEAR@1979&family=Poiret+One&family=Questrial&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <main>
         <section>
-            <h1><a href="index.html"> <img src="img/images.png" alt="Website Logo" width="25"></a> ACD</h1>
+            <!--aCD adonis' Central Designs-->
+            <h1 class="header"><a href="index.html"> <img class="logo" src="img/images.png" alt="Website Logo" width="25"></a> aCD</h1>
             
-            <search>
+            <search class="search">
                 <form action="search.html" method="get">
                     <input type="text" name="query" placeholder="Search...">
-                    <button type="submit">Search</button>
+                    <button class= "search-button" type="submit">Search</button>
                 </form>
             </search>
-            <section>
-                <p><a href="#animations">Animations</a> <a href="#vfx">VFX</a> <a href="#meshes">Meshes & Textures</a></p>
+            <section class="nav-bar">
+                <p class="navlinks"><a class="navlinks a" href="#animations">Animations</a> <a class="navlinks v" href="#vfx">VFX</a> <a class="navlinks m" href="#meshes">Meshes & Textures</a></p>
             </section>
 
-            <p>This is a simple homepage for my portfolio website. Feel free to explore my work and learn more about me. Hello, I'm a web developer thats also passionate about creating beautiful and functional websites AND animations.</p>
+            <p class="ptext">This is a simple homepage for my portfolio website. Feel free to explore my work and learn more about me. Hello, I'm a web developer thats also passionate about creating beautiful and functional websites AND animations.</p>
         </section>
 
         <section>
-            <h2 id="animations">Animations</h2>
-            <img src="img/mochi.gif" alt="Animation" width="200">
+            <h2 class="animation">Animations</h2>
+            <div class="anim-container">
+                <img class ="anim" src="img/mochi.gif" alt="Animation" width="200">
+                <img class ="anim" src="img/mochi.gif" alt="Animation" width="200">
+                <img class ="anim" src="img/mochi.gif" alt="Animation" width="200">
+            </div>
         </section>
 
         <section>
-            <h2 id="vfx">VFX</h2>
-            <img src="img/mochi.gif" alt="Animation" width="200">
+            <h2 class="vfx">VFX</h2>
+            <div class="vfx-container">
+                <img class ="vfxx" src="img/mochi.gif" alt="Animation" width="200">
+                <img class ="vfxx" src="img/mochi.gif" alt="Animation" width="200">
+                <img class ="vfxx" src="img/mochi.gif" alt="Animation" width="200">
+            </div>
         </section>
 
         <section>
-            <h2 id="meshes">Meshes / Textures</h2>
-            <img src="img/mochi.gif" alt="Animation" width="200">
+            <h2 class="meshes">Meshes / Textures</h2>
+            <div class="mesh-container">
+                <img class ="mesh" src="img/mochi.gif" alt="Animation" width="200">
+                <img class ="mesh" src="img/mochi.gif" alt="Animation" width="200">
+                <img class ="mesh" src="img/mochi.gif" alt="Animation" width="200">
+            </div>
         </section>
 
-        <footer>
-            <p>© 2026 Portfolio. All rights reserved.</p>
-            <p><a href="pgs/aboutme.html">About Me</a> <a href="pgs/contact.html">Contact Me</a> <a href="pgs/projects.html">View my Projects</a></p>
+        <footer class="portfooter">
+            <p class="footertext">© 2026 Portfolio. All rights reserved.</p>
+            <p class="navlinks"><a class="navlinks am" href="pgs/aboutme.html">About Me</a> <a class="navlinks cm" href="pgs/contact.html">Contact Me</a> <a class="navlinks vmp" href="pgs/projects.html">View my Projects</a></p>
         </footer>
     </main>
-    <script src="js/homepagescript.js"></script>
+    <script src="index.js"></script>
 </body>
 </html>
