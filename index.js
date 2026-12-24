@@ -28,3 +28,15 @@ const button = document.querySelector(".btn");
 button.addEventListener('click', function(e) {
     e.target.setAttribute('style', 'color: red; background-color: purple');
 })
+
+const imgs = document.querySelectorAll(".anim, .vfxx, .mesh");
+imgs.forEach((img) => {
+    img.addEventListener('click', function(e) {
+        e.target.style.width = '1200px';
+        e.target.style.height = '675px';
+    })
+    img.addEventListener('mouseleave', function(e) {
+        e.target.style.width = '200px';
+        e.target.style.height = '200px';
+    })
+});
